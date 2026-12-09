@@ -1,0 +1,10 @@
+name = "p2mr"
+version = "0.1.0"
+defaultTargets = ["P2MR", "genvectors"]
+
+[[lean_lib]]
+name = "P2MR"
+
+[[lean_exe]]
+name = "genvectors"
+root = "GenVectors"
