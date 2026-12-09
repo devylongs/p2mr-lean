@@ -119,4 +119,4 @@ leaf hash, fold the path, compare with the witness program). The proof does **no
 
 ## License
 
-TBD.
+ISC, the same license as btcd. See [LICENSE](LICENSE).
